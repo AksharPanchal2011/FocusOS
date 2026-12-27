@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+*.keystore
+*.jks
+keystore.properties
+*.apk
+.DS_Store
+app/src/test/snapshots/

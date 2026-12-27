@@ -1,0 +1,7 @@
+<resources>
+    <string name="blocker_desc">FocusOS uses this to notice when a blocked app opens during a study block, and covers it. It does not read what is on your screen.</string>
+    <string name="wg_next">Up next: your next study block and a live timer</string>
+    <string name="wg_countdown">Days to the next exam</string>
+    <string name="wg_streak">Streak, study time today and cards due</string>
+    <string name="wg_music">Play radio, sounds or playlists</string>
+</resources>
