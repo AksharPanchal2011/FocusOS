@@ -1,4 +1,4 @@
-<img src="docs/hero.svg" width="100%" alt="FocusOS. Your phone, on your side. A snowy valley at night with a warm cabin.">
+<img src="docs/hero.webp" width="100%" alt="FocusOS. Your phone, on your side. The name rises behind snowy peaks at night, above two warm cabins.">
 
 I built FocusOS for one very specific person: **Class 10 me.** It turns an Android phone or tablet into a place to study for board exams, and quietly keeps everything else out.
 
@@ -8,7 +8,7 @@ I built FocusOS for one very specific person: **Class 10 me.** It turns an Andro
 
 <img src="docs/launcher.webp" width="100%" alt="Not just an app. A home. The FocusOS home screen on a phone and a tablet.">
 
-A full launcher: dock, extra pages, drag and drop, and an app library that sorts itself. App icons are redrawn as frosted glass, so the whole screen matches.
+A full launcher: dock, extra pages, drag and drop, and an app library that sorts itself. App icons are redrawn as frosted glass, so the whole screen matches. The wallpaper is any photo you like.
 
 <br>
 
@@ -47,7 +47,7 @@ FocusOS is built around my subjects and my 2027 exams. Change these first:
 
 ## Under the hood
 
-Kotlin and Jetpack Compose, about 8,700 lines. The valley, the moon and the sunrise are all drawn in code.
+Kotlin and Jetpack Compose, about 8,700 lines. The built-in snowy valley, the moon and the sunrise are all drawn in code.
 
 | Folder | What's inside |
 |---|---|
